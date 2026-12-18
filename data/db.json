@@ -1,0 +1,302 @@
+{
+  "vehicles": [
+    {
+      "id": "veh-1797455353086",
+      "brand": "j",
+      "model": "pp",
+      "year": 2025,
+      "plate": "UUU",
+      "category": "Citadine",
+      "agency": "tetouan",
+      "transmission": "Automatique",
+      "fuel": "Diesel",
+      "seats": 5,
+      "luggage": 3,
+      "doors": 5,
+      "pricePerDay": 150,
+      "rating": 4.8,
+      "trips": 0,
+      "status": "Disponible",
+      "featured": false,
+      "color": "Noir Obsidienne",
+      "mileage": 12000,
+      "image": "/images/car-suv-silver.jpg",
+      "description": "Véhicule récent entretenu dans nos ateliers AtlasDrive.",
+      "features": [
+        "Climatisation auto",
+        "Apple CarPlay",
+        "Caméra de recul",
+        "Régulateur de vitesse"
+      ]
+    },
+    {
+      "id": "veh-1797452185833",
+      "brand": "renautf",
+      "model": "macan",
+      "year": 2025,
+      "plate": "D D DBBDBBD",
+      "category": "Citadine",
+      "agency": "tetouan",
+      "transmission": "Manuelle",
+      "fuel": "Diesel",
+      "seats": 5,
+      "luggage": 3,
+      "doors": 5,
+      "pricePerDay": 650,
+      "rating": 4.8,
+      "trips": 0,
+      "status": "Disponible",
+      "featured": true,
+      "color": "Noir Obsidienne",
+      "mileage": 12000,
+      "image": "/images/car-hatch-white.jpg",
+      "description": "Véhicule récent entretenu dans nos ateliers AtlasDrive.",
+      "features": [
+        "Climatisation auto",
+        "Apple CarPlay",
+        "Caméra de recul",
+        "Régulateur de vitesse"
+      ]
+    }
+  ],
+  "reservations": [
+    {
+      "id": "res-1797455583196",
+      "code": "ATD-2026-902",
+      "vehicleId": "veh-1797452185833",
+      "customerName": "1111111",
+      "customerEmail": "gg.@gmail.com",
+      "customerPhone": "000000000000",
+      "licenseNumber": "BM1212",
+      "pickupAgency": "tetouan",
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-10",
+      "days": 1,
+      "extras": [],
+      "basePrice": 650,
+      "extrasPrice": 0,
+      "totalPrice": 650,
+      "status": "Annulée",
+      "notes": "",
+      "createdAt": "2026-12-16T21:13:03.196Z"
+    },
+    {
+      "id": "res-1797452286192",
+      "code": "ATD-2026-419",
+      "vehicleId": "veh-1797452185833",
+      "customerName": "n s,nq s",
+      "customerEmail": "ddd@gmail.com",
+      "customerPhone": "111111111111111",
+      "licenseNumber": "JSSSSSSSSSSSSSSSSS",
+      "pickupAgency": "Beni Mellal",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-30",
+      "days": 10,
+      "extras": [],
+      "basePrice": 6500,
+      "extrasPrice": 0,
+      "totalPrice": 6500,
+      "status": "En cours",
+      "notes": "qsq",
+      "createdAt": "2026-12-16T20:18:06.192Z"
+    },
+    {
+      "id": "res-1797421841620",
+      "code": "ATD-2026-957",
+      "vehicleId": "veh-1797421806578",
+      "customerName": "ssss",
+      "customerEmail": "ss@gmail.com",
+      "customerPhone": "0909902020",
+      "licenseNumber": "DBÇ90",
+      "pickupAgency": "Tanger",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-20",
+      "days": 3,
+      "extras": [],
+      "basePrice": 1950,
+      "extrasPrice": 0,
+      "totalPrice": 1950,
+      "status": "En cours",
+      "notes": "vole",
+      "createdAt": "2026-12-16T11:50:41.620Z"
+    }
+  ],
+  "agencies": [
+    {
+      "id": "ag-1797422006551",
+      "city": "tetouan",
+      "name": "mediroc",
+      "address": "3DJJJJJJ",
+      "phone": "9999999999999",
+      "whatsapp": "",
+      "hours": "7j/7 · 08:00 - 20:00",
+      "airport": true
+    }
+  ],
+  "extras": [
+    {
+      "id": "ext_1797451597108",
+      "label": "sieger",
+      "pricePerDay": 50,
+      "description": ""
+    },
+    {
+      "id": "ext_1797451739582",
+      "label": "Livraison aéroport / hôtel",
+      "pricePerDay": 120,
+      "description": "Remise express des clés à l’adresse de votre choix."
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann-1797452355139",
+      "title": "see12",
+      "category": "Promotion",
+      "content": "ssqssjq",
+      "date": "2026-12-16",
+      "image": "/images/car-sport-suv.jpg",
+      "ctaText": "Voir la flotte",
+      "ctaLink": "#flotte",
+      "pinned": false,
+      "active": true,
+      "createdAt": "2026-12-16T20:19:15.139Z"
+    }
+  ],
+  "complaints": [
+    {
+      "id": "rec-1797454309985",
+      "code": "REC-2026-959",
+      "customerName": "ffffffffffff",
+      "customerPhone": "090909090",
+      "customerEmail": "",
+      "bookingCode": "",
+      "category": "Service client",
+      "subject": "",
+      "message": "0000000",
+      "status": "Résolue",
+      "adminNote": "",
+      "createdAt": "2026-12-16T20:51:49.985Z"
+    },
+    {
+      "id": "rec-1797454258671",
+      "code": "REC-2026-704",
+      "customerName": "dtdttd",
+      "customerPhone": "0898989898989",
+      "customerEmail": "",
+      "bookingCode": "",
+      "category": "Autre",
+      "subject": "",
+      "message": "ta3amol 0 dial charika",
+      "status": "Résolue",
+      "adminNote": "confirmer",
+      "createdAt": "2026-12-16T20:50:58.671Z"
+    }
+  ],
+  "historicalRevenue": [],
+  "settings": {
+    "siteName": "mediroc car re",
+    "tagline": "Location de Véhicules Premium",
+    "logoUrl": "/uploads/img-1797372183780-f8fa068614b2.png",
+    "phone": "+212 5 23 48 90 12",
+    "whatsapp": "06 77 11 52 11",
+    "email": "contact@atlasdrive.ma",
+    "address": "148 Boulevard Mohammed V, Beni Mellal, Maroc",
+    "hours": "7j/7 · 08:00 - 20:00",
+    "announcement": "",
+    "footerNote": "Votre partenaire au Maroc. Des véhicules récents, entretenus et livrés dans nos agences avec assistance 24h/24.",
+    "showAgencies": true,
+    "showAnnouncements": true,
+    "showComplaints": true,
+    "showTestimonials": false,
+    "showFaq": true,
+    "hero": {
+      "badge": "Nouvelle plateforme de location",
+      "titleLine1": "Louez l’excellence,",
+      "titleAccent": "roulez sans limites.",
+      "subtitle": "De la citadine agile au SUV de prestige, réservez en quelques secondes un véhicule récent avec assurance tous risques, entretien suivi et assistance 24h/24.",
+      "ctaText": "Explorer la flotte",
+      "secondaryCtaText": "Nos agences",
+      "ratingValue": "4.5",
+      "ratingLabel": "+1 200 avis vérifiés",
+      "supportValue": "24h/24",
+      "supportLabel": "Assistance routière",
+      "image": "/images/car-sedan-black.jpg"
+    },
+    "adminBanner": {
+      "kicker": "Espace Administrateur Sécurisé",
+      "title": "Une seule page pour tout piloter",
+      "description": "Consultez le taux de réservation, vos statistiques, gérez la flotte, traitez les dossiers clients et modifiez chaque section du site depuis un tableau de bord unique.",
+      "buttonText": "Ouvrir le tableau de bord Admin"
+    },
+    "benefits": [
+      {
+        "id": "ben-1",
+        "title": "Assurance incluse",
+        "desc": "Couverture responsabilité civile et option zéro franchise pour conduire l’esprit tranquille."
+      },
+      {
+        "id": "ben-2",
+        "title": "Véhicules révisés & propres",
+        "desc": "Chaque véhicule est contrôlé, désinfecté et entretenu avec soin avant chaque départ."
+      },
+      {
+        "id": "ben-3",
+        "title": "Annulation flexible",
+        "desc": "Modifiez ou annulez votre réservation gratuitement jusqu’à 24h avant le départ."
+      },
+      {
+        "id": "ben-4",
+        "title": "Assistance 24h/24",
+        "desc": "Un véhicule de remplacement et une équipe dédiée partout au Maroc, jour et nuit."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "step": "01",
+        "title": "Choisissez votre modèle",
+        "desc": "Filtrez par ville, budget ou catégorie et consultez les équipements et disponibilités en direct."
+      },
+      {
+        "id": "step-2",
+        "step": "02",
+        "title": "Réservez en ligne",
+        "desc": "Sélectionnez vos dates et options de confort. Le tarif TTC s’affiche instantanément sans frais cachés."
+      },
+      {
+        "id": "step-3",
+        "step": "03",
+        "title": "Récupérez les clés",
+        "desc": "Retrait express en agence ou livraison à votre hôtel / aéroport avec état des lieux digital."
+      }
+    ],
+    "testimonials": [],
+    "faq": [
+      {
+        "id": "faq-1",
+        "q": "Quels documents sont nécessaires pour louer un véhicule ?",
+        "a": "Une pièce d’identité ou passeport en cours de validité, un permis de conduire valide depuis au moins 2 ans, ainsi qu’un dépôt de garantie (empreinte bancaire ou chèque de caution selon la catégorie)."
+      },
+      {
+        "id": "faq-2",
+        "q": "L’annulation est-elle vraiment gratuite ?",
+        "a": "Oui, vous pouvez modifier ou annuler votre réservation sans aucun frais jusqu’à 24 heures avant l’heure prévue de retrait."
+      },
+      {
+        "id": "faq-3",
+        "q": "Proposez-vous la livraison à l’aéroport ou à l’hôtel ?",
+        "a": "Absolument. Nos équipes assurent l’accueil VIP aux aéroports de Casablanca (CMN), Marrakech (RAK), Rabat (RBA), Agadir (AGA) et Tanger (TNG), ainsi que la livraison directe à votre hôtel ou domicile."
+      },
+      {
+        "id": "faq-4",
+        "q": "Les véhicules sont-ils contrôlés avant chaque location ?",
+        "a": "Oui, chaque véhicule bénéficie d’un contrôle technique rigoureux, d’un nettoyage complet et d’un entretien suivi avant sa remise, avec assistance dépannage 24h/24 et 7j/7."
+      },
+      {
+        "id": "faq-5",
+        "q": "Puis-je ajouter un deuxième conducteur ou prolonger ma location ?",
+        "a": "Bien sûr. Vous pouvez ajouter un conducteur supplémentaire lors de la réservation ou demander une prolongation de durée à tout moment en nous contactant directement sur WhatsApp ou par téléphone."
+      }
+    ]
+  }
+}
